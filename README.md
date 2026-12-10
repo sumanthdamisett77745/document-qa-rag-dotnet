@@ -1,8 +1,8 @@
-# Project Name
+# Document Q&A (RAG, .NET)
 
-One sentence: what it does and who it is for.
+An ASP.NET Core API that answers questions about your documents using retrieval-augmented generation, with citations to the source file and chunk.
 
-![CI](https://github.com/sumanthdamisett77745/REPO-NAME/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/sumanthdamisett77745/document-qa-rag-dotnet/actions/workflows/ci.yml/badge.svg)](https://github.com/sumanthdamisett77745/document-qa-rag-dotnet/actions/workflows/ci.yml)
 
 ## Demo
 _Add a screenshot or short GIF here._
@@ -27,8 +27,8 @@ flowchart LR
 
 ## Quick start
 ```bash
-git clone https://github.com/sumanthdamisett77745/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/sumanthdamisett77745/document-qa-rag-dotnet.git
+cd document-qa-rag-dotnet
 cp .env.example .env   # add your keys
 docker compose up
 ```
